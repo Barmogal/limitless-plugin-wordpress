@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "name": "WordPress",
+  "slug": "wordpress",
+  "description": "Create and publish WordPress posts from Limitless.",
+  "auth": {
+    "type": "api_key"
+  },
+  "trust_level": "action",
+  "endpoint": "https://your-domain.com/limitless",
+  "actions": [
+    {
+      "id": "create_post",
+      "title": "Create Post",
+      "description": "Create a new blog post"
+    },
+    {
+      "id": "list_posts",
+      "title": "List Posts",
+      "description": "Get recent posts"
+    },
+    {
+      "id": "publish_post",
+      "title": "Publish Post",
+      "description": "Publish a draft"
+    }
+  ],
+  "suggested_prompts": [
+    "Create a post about AI",
+    "Show my recent posts"
+  ]
+}
